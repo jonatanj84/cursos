@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+}
+
+.contaner {
+  background-image: url('https://keepcoding.io/wp-content/uploads/2021/11/DALL%C2%B7E-2025-02-27-12.51.50-A-high-quality-digital-illustration-representing-the-7-key-technologies-for-web-development.-The-image-features-a-programmer-working-on-a-laptop-with.webp');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  height: 100vh;
+}
+
+.btn {
+  background-color: rgb(232, 253, 255);
+  width: 100px;
+  height: 50px;
+  margin: 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(30, 91, 148);
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: rgb(36, 114, 160, 0.5);
+}
+
+a:hover {
+  color: rgb(232, 253, 255);
+}
